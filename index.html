@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- 
+  ========================================================
+  BARBERSHOP PORTFOLIO WEBSITE
+  
+  HOW TO EDIT:
+  - Colors: Open css/style.css and look at the :root variables at the top.
+  - Text & Prices: Scroll through this file and replace the placeholder text.
+  - Contact Details: Go to the very bottom (<section id="contact">).
+  - Images: Replace the <img> src attributes with your own image paths.
+    Note: The main hero background is in css/style.css under '.hero'.
+  ========================================================
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gentlemen's Edge | Premium Barbershop</title>
+    <meta name="description"
+        content="Premium barbershop services including haircuts, beard trims, and hot towel shaves.">
+
+    <!-- Google Fonts for Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">The Gentlemen's Edge</a>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="subtitle slide-up">Welcome to The Gentlemen's Edge</span>
+            <h1 class="title slide-up-delay-1">A Premium Grooming Experience</h1>
+            <p class="description slide-up-delay-2">Classic barbering techniques meets modern style. Sit back, relax,
+                and let our master barbers elevate your look.</p>
+            <div class="hero-buttons slide-up-delay-3">
+                <a href="#services" class="btn btn-primary">Our Services</a>
+                <a href="#contact" class="btn btn-outline">Book an Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <div class="image-wrapper">
+                    <!-- Local premium generated image -->
+                    <img src="assets/images/about-img.png" alt="Master Barber at work" loading="lazy">
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">Mastering the Art of Grooming Since 2010</h2>
+                <p>At The Gentlemen's Edge, we believe that a great haircut is more than just a service—it's an
+                    experience. Found in the heart of the city, our barbershop offers a sanctuary for modern gentlemen
+                    to sharpen their style.</p>
+                <p>Our team of master barbers is dedicated to providing meticulous attention to detail, combining
+                    classic traditional barbering with contemporary trends.</p>
+
+                <div class="about-features">
+                    <div class="feature">
+                        <h3>10+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="feature">
+                        <h3>5K+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="feature">
+                        <h3>100%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section bg-darker" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">What We Offer</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-desc">From tailored haircuts to classic hot towel shaves, we offer a comprehensive
+                    range of grooming services designed specifically for men.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3 class="service-title">Haircut</h3>
+                    <p class="service-desc">A tailored haircut designed to suit your face shape and personal style,
+                        finished with premium styling products.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧔</div>
+                    <h3 class="service-title">Beard Trim</h3>
+                    <p class="service-desc">Precision beard shaping, trimming, and conditioning to keep your facial hair
+                        looking sharp and healthy.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧴</div>
+                    <h3 class="service-title">Skin Fade</h3>
+                    <p class="service-desc">A seamless, expertly blended fade from skin to top, delivering a crisp,
+                        clean, and modern look.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👦</div>
+                    <h3 class="service-title">Kids Cut</h3>
+                    <p class="service-desc">Professional and patient grooming for the young gentlemen. A stylish cut in
+                        a comfortable environment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚿</div>
+                    <h3 class="service-title">Hair Wash & Styling</h3>
+                    <p class="service-desc">A relaxing scalp massage and wash, followed by expert blow-drying and
+                        styling to perfection.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🪒</div>
+                    <h3 class="service-title">Hot Towel Shave</h3>
+                    <p class="service-desc">The ultimate relaxation experience. A traditional straight razor shave with
+                        hot towels and rich lather.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Rates</span>
+                <h2 class="section-title">Transparent Pricing</h2>
+                <p class="section-desc">Premium quality service with straightforward pricing.</p>
+            </div>
+
+            <div class="pricing-menu">
+                <div class="price-list">
+                    <h3 class="price-list-title">Hair Services</h3>
+                    <ul class="prices">
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Classic Haircut</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$35</span>
+                            </div>
+                            <p class="price-desc">45 mins - Includes wash and styling</p>
+                        </li>
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Skin Fade</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$40</span>
+                            </div>
+                            <p class="price-desc">60 mins - Precision fade to the skin</p>
+                        </li>
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Kids Cut (&lt; 12 yrs)</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$25</span>
+                            </div>
+                            <p class="price-desc">30 mins - Stylish cut for young gents</p>
+                        </li>
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Buzz Cut</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$20</span>
+                            </div>
+                            <p class="price-desc">20 mins - Simple all-over clipper cut</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="price-list">
+                    <h3 class="price-list-title">Beard & Shave</h3>
+                    <ul class="prices">
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Beard Trim & Shape</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$20</span>
+                            </div>
+                            <p class="price-desc">30 mins - Precision shaping & beard oil</p>
+                        </li>
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Hot Towel Shave</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$35</span>
+                            </div>
+                            <p class="price-desc">45 mins - Traditional straight razor experience</p>
+                        </li>
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">The Executive Package</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$65</span>
+                            </div>
+                            <p class="price-desc">75 mins - Haircut + Hot Towel Shave</p>
+                        </li>
+                        <li class="price-item">
+                            <div class="price-info">
+                                <span class="price-name">Beard Colouring</span>
+                                <span class="price-dots"></span>
+                                <span class="price-value">$25</span>
+                            </div>
+                            <p class="price-desc">30 mins - Natural looking beard dye</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section bg-darker" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Grooming Gallery</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Premium local gallery images -->
+                <div class="gallery-item">
+                    <img src="assets/images/gallery-1.png" alt="Gallery Image 1" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery-2.png" alt="Gallery Image 2" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery-3.png" alt="Gallery Image 3" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery-4.png" alt="Gallery Image 4" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery-1.png" alt="Gallery Image 5" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery-2.png" alt="Gallery Image 6" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Client Reviews</span>
+                <h2 class="section-title">What They Say</h2>
+            </div>
+
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <!-- Review 1 -->
+                    <div class="testimonial-card active">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">Best haircut I've had in years. The attention to detail is
+                            unmatched, and the atmosphere is exactly what you want from a premium barbershop. Highly
+                            recommend the hot towel shave.</p>
+                        <div class="testimonial-author">
+                            <h4>James Wilson</h4>
+                            <span>Regular Client</span>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">Found my new go-to spot. The barbers here actually listen to what
+                            you want and have the skills to deliver. The skin fade was absolutely flawless.</p>
+                        <div class="testimonial-author">
+                            <h4>Michael Chang</h4>
+                            <span>First-time Client</span>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">Great vibe, great music, and even better service. I bring both my
+                            sons here for their cuts, and the barbers are always patient and give them sharp styles.</p>
+                        <div class="testimonial-author">
+                            <h4>David Thompson</h4>
+                            <span>Regular Client</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prev-btn" aria-label="Previous review">❮</button>
+                    <button class="slider-btn next-btn" id="next-btn" aria-label="Next review">❯</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Info Section -->
+    <section class="contact section bg-darker" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Visit Our Shop</h2>
+                <p>Ready for an upgrade? Drop by our shop or book an appointment online. We look forward to giving you
+                    the premier grooming experience.</p>
+
+                <div class="info-items">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h4>Address</h4>
+                            <p>123 Barber Street, Style District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-text">
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Fri: 9:00 AM - 8:00 PM<br>Sat: 9:00 AM - 6:00 PM<br>Sun: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">Fb</a>
+                    <a href="#" class="social-link" aria-label="Instagram">Ig</a>
+                    <a href="#" class="social-link" aria-label="Twitter">X</a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <form id="contact-form" class="contact-form" action="https://formspree.io/f/mvzwjppy" method="POST"
+                    novalidate>
+                    <h3>Book an Appointment</h3>
+
+                    <div class="form-group">
+                        <label for="name" class="sr-only">Name</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required
+                            aria-required="true" aria-describedby="name-error">
+                        <span class="error-msg" id="name-error">Please enter your name.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="sr-only">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="Your Email"
+                            required aria-required="true" aria-describedby="email-error">
+                        <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-select" class="sr-only">Service</label>
+                        <select id="service-select" name="service" class="form-control" required aria-required="true"
+                            aria-describedby="service-error">
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="haircut">Haircut</option>
+                            <option value="beard">Beard Trim</option>
+                            <option value="fade">Skin Fade</option>
+                            <option value="shave">Hot Towel Shave</option>
+                            <option value="other">Other / General Inquiry</option>
+                        </select>
+                        <span class="error-msg" id="service-error">Please select a service.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="sr-only">Message or Preferred Time</label>
+                        <textarea id="message" name="message" class="form-control"
+                            placeholder="Your Message or Preferred Time" rows="4" required aria-required="true"
+                            aria-describedby="message-error"></textarea>
+                        <span class="error-msg" id="message-error">Please enter a message.</span>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="btn btn-primary btn-block">Submit Request</button>
+
+                    <!-- Success Message (hidden by default) -->
+                    <div class="form-success" id="form-success">
+                        Thank you! Your appointment request has been sent. We will contact you shortly to confirm.
+                    </div>
+
+                    <!-- Error Message (hidden by default) -->
+                    <div class="form-error" id="form-error">
+                        Oops! There was a problem submitting your form. Please try again.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#home" class="logo footer-logo">The Gentlemen's Edge</a>
+                <p class="copyright">&copy; <span id="current-year"></span> The Gentlemen's Edge Barbershop. All rights
+                    reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
